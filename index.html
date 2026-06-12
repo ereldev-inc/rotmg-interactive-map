@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RotMG Interactive Map</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-header">
+
+            <img
+                src="assets/logo.png"
+                alt="RotMG Map"
+                class="logo"
+            >
+
+            <h1>Realm Of The Mad God Interactive Map</h1>
+
+        </div>
+
+        <div class="sidebar-content">
+
+            <label>
+                <input
+                    type="checkbox"
+                    checked
+                    id="layer-difficulties"
+                >
+                Biomes difficulties
+            </label>
+
+            <div class="sub-options">
+
+                <label>
+                    <input
+                        type="checkbox"
+                        class="difficulty-child"
+                        data-layer="layer-difficulties-rookie"
+                        checked
+                    >
+                    Rookie
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        class="difficulty-child"
+                        data-layer="layer-difficulties-adept"
+                        checked
+                    >
+                    Adept
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        class="difficulty-child"
+                        data-layer="layer-difficulties-veteran"
+                        checked
+                    >
+                    Veteran
+                </label>
+
+            </div>
+
+            <label>
+                <input
+                    type="checkbox"
+                    class="layer-checkbox"
+                    checked
+                    data-layer="layer-names"
+                >
+                Biomes names (WIP)
+            </label>
+
+            <label>
+                <input
+                    type="checkbox"
+                    class="layer-checkbox"
+                    checked
+                    data-layer="layer-portals"
+                >
+                Portals
+            </label>
+
+        </div>
+
+        <div class="sidebar-footer">
+            Ereldev - version 1.0
+        </div>
+
+    </aside>
+
+    <main class="viewer">
+
+        <div class="map-container">
+
+            <img
+                src="assets/map.png"
+                class="layer"
+                alt="map"
+            >
+
+            <img
+                src="assets/map-portals.png"
+                id="layer-portals"
+                class="layer overlay"
+                alt="portals"
+            >
+
+            <img
+                src="assets/difficulties-rookie.png"
+                id="layer-difficulties-rookie"
+                class="layer overlay"
+                alt="difficulties"
+            >
+
+            <img
+                src="assets/difficulties-adept.png"
+                id="layer-difficulties-adept"
+                class="layer overlay"
+                alt="difficulties"
+            >
+
+            <img
+                src="assets/difficulties-veteran.png"
+                id="layer-difficulties-veteran"
+                class="layer overlay"
+                alt="difficulties"
+            >
+
+            <img
+                src="assets/biomes-names.png"
+                id="layer-names"
+                class="layer overlay"
+                alt="names"
+            >
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
